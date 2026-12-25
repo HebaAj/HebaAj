@@ -20,7 +20,7 @@ As a research intern at Symbolic Software (Sep–Oct 2026), I worked on [Verifpa
 
 I initiated and led the research and implementation of [AdaptiveQKE](https://github.com/HebaAj/AdaptiveQKE), a client-side policy that chooses the hybrid ML-KEM/ECDH key-exchange group for each TLS 1.3 connection, based on measured RTT and device resource limits. The choice is made before the handshake, and the TLS 1.3 handshake itself is not modified.
 
-Across **1,800 controlled handshakes** (3 device × 3 network profiles), it had lower median latency than the strongest fixed group in 8 of 9 conditions (12.8% lower on average, up to 36.1%) and used 26.2% fewer handshake bytes on average.
+We evaluated it over **1,800 controlled handshakes** across 3 device × 3 network profiles. It uses the strongest group when conditions allow and a lighter one when the network or device is limited, trading security level for a lower handshake cost. Full results and limitations are in the repository.
 
 [Thesis](https://github.com/HebaAj/AdaptiveQKE/blob/main/docs/AdaptiveQKE-thesis.pdf) · [Code and dataset](https://github.com/HebaAj/AdaptiveQKE) · [DOI](https://doi.org/10.5281/zenodo.23244638)
 
