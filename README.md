@@ -2,11 +2,13 @@
 
 Cybersecurity engineer focused on applied cryptography, security protocol analysis, and post-quantum TLS. B.Sc. in Cybersecurity Engineering, University College of Applied Sciences (UCAS), Gaza.
 
+Open to remote roles in applied cryptography and protocol verification, and to master's or PhD positions.
+
 ## Security research
 
 ### Verifpal: protocol analysis tool
 
-I contribute to [Verifpal](https://github.com/symbolicsoft/verifpal), the security protocol verifier maintained by Dr. Nadim Kobeissi. Through source review and testing, I identified five missed attacks in its analysis engine, each fixed with credit to my findings in the repository:
+As a research intern at Symbolic Software (Sep–Oct 2026), I worked on [Verifpal](https://github.com/symbolicsoft/verifpal), the security protocol verifier maintained by Dr. Nadim Kobeissi. Through source review and testing, I identified five missed attacks in its analysis engine, each fixed with credit to my findings in the repository:
 
 - [Missed unlinkability attack on values assembled from transmitted parts](https://github.com/symbolicsoft/verifpal/commit/d9d5d7542b54fed86e4ee4772a7768f4a95de0e3)
 - [Missed confidentiality attack from incorrect disclosure tracking](https://github.com/symbolicsoft/verifpal/commit/b2b4ef2f88481cf3e29b4c1ea490e6ffb89077c4)
@@ -28,7 +30,7 @@ Across **1,800 controlled handshakes** (3 device × 3 network profiles), it had 
 
 ## Tools and languages
 
-Python · Java · Solidity · Bash · Linux · Git · OpenSSL · Verifpal · Wireshark · Burp Suite · Snort
+Python · Java · Solidity · Bash · Linux · Git · OpenSSL · liboqs · Verifpal · Wireshark · LaTeX
 
 ## Other open-source work
 
