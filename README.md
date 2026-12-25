@@ -24,7 +24,6 @@ Across **1,800 controlled handshakes** (3 device × 3 network profiles), it had 
 
 ## Learning notes
 
-- [Applied Cryptanalysis](https://github.com/HebaAj/Applied-Cryptanalysis): number theory and attacks on AES, RSA, Diffie–Hellman, and elliptic curves.
 - [Smart Contract Security](https://github.com/HebaAj/Smart-Contract-Security): Solidity vulnerability patterns, built through Ethernaut.
 
 ## Tools and languages
